@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+body{background:#f3f4f6}
+.dashboard{display:flex;min-height:100vh}
+.sidebar{background:#111827;color:#e5e7eb;width:230px;padding:20px;display:flex;flex-direction:column;gap:20px}
+.brand{font-size:1.3rem;font-weight:700}
+.nav a{display:block;margin:8px 0;text-decoration:none;color:#d1d5db;font-size:0.95rem}
+.nav a.active,.nav a:hover{color:#fff}
+.main{flex:1;display:flex;flex-direction:column}
+.topbar{background:#ffffff;padding:15px 24px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e5e7eb}
+.topbar-title{font-size:1.1rem;font-weight:600}
+.user{font-size:0.9rem;color:#6b7280}
+.content{padding:20px 24px;display:flex;flex-direction:column;gap:20px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:#ffffff;padding:16px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,0.07)}
+.card-title{font-size:0.9rem;color:#6b7280;margin-bottom:6px}
+.card-value{font-size:1.4rem;font-weight:700}
+.card-sub{font-size:0.8rem;color:#9ca3af;margin-top:4px}
+.section{background:#ffffff;padding:16px;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,0.07)}
+.section-title{font-size:1rem;font-weight:600;margin-bottom:10px}
+.list{list-style:none;font-size:0.9rem;color:#4b5563}
+.list li{padding:6px 0;border-bottom:1px solid #e5e7eb}
+.list li:last-child{border-bottom:none}
+@media (max-width:768px){
+.dashboard{flex-direction:column}
+.sidebar{width:100%;flex-direction:row;align-items:center;justify-content:space-between}
+.nav{display:flex;gap:12px;font-size:0.85rem}
+.cards{grid-template-columns:repeat(1,minmax(0,1fr))}
+}
+</style>
+</head>
+<body>
+<div class="dashboard">
+<aside class="sidebar">
+<div class="brand">Student Portal</div>
+<div class="nav">
+<a href="#" class="active">Dashboard</a>
+<a href="#">Courses</a>
+<a href="#">Marks</a>
+<a href="#">Profile</a>
+</div>
+</aside>
+<div class="main">
+<header class="topbar">
+<div class="topbar-title">Welcome, John</div>
+<div class="user">Current Semester: IV</div>
+</header>
+<main class="content">
+<section class="cards">
+<div class="card">
+<div class="card-title">Enrolled Courses</div>
+<div class="card-value">6</div>
+<div class="card-sub">3 ongoing today</div>
+</div>
+<div class="card">
+<div class="card-title">Average Marks</div>
+<div class="card-value">82%</div>
+<div class="card-sub">Last exam: 88%</div>
+</div>
+<div class="card">
+<div class="card-title">Unread Notifications</div>
+<div class="card-value">4</div>
+<div class="card-sub">2 from faculty</div>
+</div>
+</section>
+<section class="section">
+<div class="section-title">Notifications</div>
+<ul class="list">
+<li>Assignment 2 for Web Tech due tomorrow</li>
+<li>Mid-term timetable uploaded</li>
+<li>Lab marks for DBMS updated</li>
+</ul>
+</section>
+<section class="section">
+<div class="section-title">Recent Activities</div>
+<ul class="list">
+<li>Joined course: Theory of Computation</li>
+<li>Submitted Quiz 1 in Data Mining</li>
+<li>Viewed announcement: Hackathon registration open</li>
+</ul>
+</section>
+</main>
+</div>
+</div>
+</body>
+</html>
